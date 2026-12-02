@@ -48,5 +48,26 @@ class Num {
 
             return nums
         }
+
+        fun comb(n: Int, k: Int): Long {
+            if (k < 0 || k > n) return 0
+            if (k == 0 || k == n) return 1
+
+            val kOpt = minOf(k, n - k)
+            var result = 1L
+            for (i in 1..kOpt) {
+                result = result * (n - i + 1) / i
+            }
+            return result
+        }
+
+        fun factorial(n: Int): Long {
+            require(n >= 0) { "Factorial is not defined for negative numbers" }
+            var result = 1L
+            for (i in 2..n) {
+                result *= i
+            }
+            return result
+        }
     }
 }

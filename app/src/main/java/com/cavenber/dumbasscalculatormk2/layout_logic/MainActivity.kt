@@ -28,6 +28,8 @@ import com.cavenber.dumbasscalculatormk2.layout_logic.geometry_calculations.Line
 import com.cavenber.dumbasscalculatormk2.layout_logic.geometry_calculations.MidPoint
 import com.cavenber.dumbasscalculatormk2.layout_logic.triangular_calculations.PythagoreanTheorem
 import com.cavenber.dumbasscalculatormk2.layout_logic.basic_calculations.QuadraticEquation
+import com.cavenber.dumbasscalculatormk2.layout_logic.probability_calculations.BinomialDistribution
+import com.cavenber.dumbasscalculatormk2.layout_logic.probability_calculations.PoissonDistribution
 import com.cavenber.dumbasscalculatormk2.layout_logic.triangular_calculations.SineFormula
 import com.google.android.material.navigation.NavigationView
 
@@ -170,6 +172,18 @@ class MainActivity : AppCompatActivity() {
                     supportFragmentManager.beginTransaction().replace(
                         R.id.program_container,
                         ExpectedValue()
+                    ).commit()
+                }
+                R.id.snv_binomial_distribution -> {
+                    supportFragmentManager.beginTransaction().replace(
+                        R.id.program_container,
+                        BinomialDistribution()
+                    ).commit()
+                }
+                R.id.snv_poisson_distribution -> {
+                    supportFragmentManager.beginTransaction().replace(
+                        R.id.program_container,
+                        PoissonDistribution()
                     ).commit()
                 }
             }

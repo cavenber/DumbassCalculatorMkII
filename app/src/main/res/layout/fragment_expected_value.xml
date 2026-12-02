@@ -117,7 +117,7 @@
             android:id="@+id/ev_ans"
             android:layout_width="100dp"
             android:layout_height="wrap_content"
-            android:hint="Answer"
+            android:hint="@string/answer_hint"
             android:textColorHint="@color/pale_brown"
             android:inputType="none"
             android:focusable="false"

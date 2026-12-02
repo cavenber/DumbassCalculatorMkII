@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/beige"
+    android:layout_marginTop="?attr/actionBarSize"
+    android:paddingTop="60dp"
+    android:paddingHorizontal="10dp"
+    android:layout_marginBottom="?attr/actionBarSize"
+    tools:context=".layout_logic.probability_calculations.BinomialDistribution">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="10dp"
+        android:gravity="center"
+        android:textSize="24sp"
+        android:textColor="@color/dark_brown"
+        android:fontFamily="@font/milky_vintage"
+        android:text="nCk * p^k * (1 - p)^n-k"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textColor="@color/dark_brown"
+            android:fontFamily="@font/milky_vintage"
+            android:text="Number of Trials (n) = " />
+
+        <EditText
+            android:id="@+id/bd_n"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/input_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="24sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <RadioGroup
+            android:id="@+id/bd_grpS"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:checkedButton="@id/bd_btnE">
+            <RadioButton
+                android:id="@+id/bd_btnL"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/RadioButton"
+                android:textColor="@color/brown"
+                android:textSize="20sp"
+                android:text="&lt;" />
+            <RadioButton
+                android:id="@+id/bd_btnLE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/RadioButton"
+                android:textColor="@color/brown"
+                android:textSize="20sp"
+                android:text="&lt;=" />
+            <RadioButton
+                android:id="@+id/bd_btnE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/RadioButton"
+                android:textColor="@color/brown"
+                android:textSize="20sp"
+                android:text="=" />
+            <RadioButton
+                android:id="@+id/bd_btnGE"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/RadioButton"
+                android:textColor="@color/brown"
+                android:textSize="20sp"
+                android:text="&gt;=" />
+            <RadioButton
+                android:id="@+id/bd_btnG"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/RadioButton"
+                android:textColor="@color/brown"
+                android:textSize="20sp"
+                android:text="&gt;" />
+        </RadioGroup>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textColor="@color/dark_brown"
+            android:fontFamily="@font/milky_vintage"
+            android:text="Success in n (k) = " />
+
+        <EditText
+            android:id="@+id/bd_k"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/input_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="24sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textColor="@color/dark_brown"
+            android:fontFamily="@font/milky_vintage"
+            android:text="Single Trial Probability (p) = " />
+
+        <EditText
+            android:id="@+id/bd_p"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/input_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="24sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/bd_ansTxt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textColor="@color/dark_brown"
+            android:fontFamily="@font/milky_vintage"
+            android:text="P(X = k) = " />
+
+        <EditText
+            android:id="@+id/bd_ans"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/answer_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:focusable="false"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="24sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+    </LinearLayout>
+
+    <include
+        layout="@layout/input_base"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"/>
+
+</LinearLayout>

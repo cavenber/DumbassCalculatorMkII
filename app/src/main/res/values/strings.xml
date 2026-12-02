@@ -7,6 +7,6 @@
     <string name="displeased_message">error due to idiotic actions</string>
     <string name="input_hint">Input</string>
     <string name="answer_hint">Answer</string>
-    <!-- TODO: Remove or change this placeholder text -->
+
     <string name="hello_blank_fragment">the nerd who made this is too lazy to finish this yet</string>
 </resources>

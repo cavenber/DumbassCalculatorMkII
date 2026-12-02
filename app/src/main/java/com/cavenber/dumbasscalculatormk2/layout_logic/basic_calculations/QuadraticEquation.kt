@@ -60,14 +60,13 @@ class QuadraticEquation : Fragment() {
                     etX.setText("No Real Roots")
                 } else if (discriminant == 0.0) {
                     val x = ((-b + (b.pow(2) - 4 * (a * c)).pow(0.5)) / (2 * a))
-
                     etX.setText(Num.toString(x))
 
                 } else if (discriminant > 0) {
                     val x1 = (-b + (b.pow(2) - 4 * a * c).pow(0.5)) / (2 * a)
                     val x2 = (-b - (b.pow(2) - 4 * a * c).pow(0.5)) / (2 * a)
-
                     etX.setText(String.format("%s, %s", Num.toString(x1), Num.toString(x2)))
+
                 } else {
                     throw RuntimeException("to go to catch block")
                 }
