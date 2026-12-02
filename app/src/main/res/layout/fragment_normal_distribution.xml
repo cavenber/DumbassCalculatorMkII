@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/beige"
+    android:layout_marginTop="?attr/actionBarSize"
+    android:paddingTop="60dp"
+    android:paddingHorizontal="10dp"
+    android:layout_marginBottom="?attr/actionBarSize"
+    tools:context=".layout_logic.probability_calculations.NormalDistribution">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="10dp"
+        android:gravity="center"
+        android:textSize="28sp"
+        android:textColor="@color/dark_brown"
+        android:fontFamily="@font/milky_vintage"
+        android:text="(n &lt; X &lt; n) -&gt; n%"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <EditText
+            android:id="@+id/nd_nx"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/input_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="28sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="28sp"
+            android:textColor="@color/dark_brown"
+            android:fontFamily="@font/milky_vintage"
+            android:text=" &lt; X &lt; " />
+
+        <EditText
+            android:id="@+id/nd_xn"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/input_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="28sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textColor="@color/dark_brown"
+            android:fontFamily="@font/milky_vintage"
+            android:text="Mean (&#956;) = " />
+
+        <EditText
+            android:id="@+id/nd_m"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/input_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="24sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:textColor="@color/dark_brown"
+            android:fontFamily="@font/milky_vintage"
+            android:text="Standard Deviation (&#963;) = " />
+
+        <EditText
+            android:id="@+id/nd_sd"
+            android:layout_width="100dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/input_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="24sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="28sp"
+            android:textColor="@color/dark_brown"
+            android:fontFamily="@font/milky_vintage"
+            android:text="f(x) = " />
+
+        <EditText
+            android:id="@+id/nd_ans"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/answer_hint"
+            android:textColorHint="@color/pale_brown"
+            android:inputType="none"
+            android:focusable="false"
+            android:maxLines="1"
+            android:textColor="@color/brown"
+            android:textSize="28sp"
+            android:fontFamily="@font/milky_vintage"
+            android:backgroundTint="@color/dark_brown" />
+
+    </LinearLayout>
+
+    <include
+        layout="@layout/input_base"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"/>
+
+</LinearLayout>

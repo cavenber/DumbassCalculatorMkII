@@ -100,6 +100,10 @@
             <item
                 android:id="@+id/snv_poisson_distribution"
                 android:title="Poisson Distribution" />
+
+            <item
+                android:id="@+id/snv_normal_distribution"
+                android:title="Normal Distribution" />
         </menu>
     </item>
 

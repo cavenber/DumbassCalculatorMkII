@@ -61,16 +61,21 @@
         android:background="@color/beige"
         android:fitsSystemWindows="true">
 
+        <include
+            layout="@layout/nav_header"
+            android:layout_width="match_parent"
+            android:layout_height="80dp" />
+
         <com.google.android.material.navigation.NavigationView
             android:id="@+id/nv_side"
             style="@style/NavigationDrawer"
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
+            android:fitsSystemWindows="true"
             android:background="@color/beige"
             app:menu="@menu/side_tabs"
             app:itemTextColor="@color/dark_brown"
-            app:headerLayout="@layout/nav_header"
             app:subheaderColor="@color/dark_brown"
             app:subheaderTextAppearance="@style/NavbarSubheaderText"
             app:itemTextAppearance="@style/NavbarText" />
